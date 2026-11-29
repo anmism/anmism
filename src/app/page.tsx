@@ -24,6 +24,14 @@ type Project = {
 
 const projects: Project[] = [
   {
+    name: "Shotzo",
+    tagline: "Motion graphics app to create saas demos",
+    description:
+      "Create smooth, exportable motion graphics for your SaaS demos. No design skills required.",
+    logo: "/shotzo.svg",
+    url: "https://shotzo.anmism.com",
+  },
+  {
     name: "Screenzo",
     tagline: "Screen recording with intent",
     description:
