@@ -23,6 +23,14 @@ type Project = {
 };
 
 const projects: Project[] = [
+    {
+    name: "Agma360-BOT",
+    tagline: "An telegram bot that does everything with shared memory",
+    description:
+      "A fully autonomous digital coworker that can perform tasks, manage projects, and communicate with team members. It uses shared memory to remember context and improve its performance over time.",
+    logo: "/agma360.png",
+    url: "https://t.me/agma360_bot",
+  },
   {
     name: "Shotzo",
     tagline: "Motion graphics app to create saas demos",
